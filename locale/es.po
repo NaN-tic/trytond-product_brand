@@ -113,3 +113,11 @@ msgstr "Marca"
 msgctxt "view:product.brand:"
 msgid "Brands"
 msgstr "Marcas"
+
+msgctxt "model:product.brand,string:"
+msgid "Product Brand"
+msgstr "Marca"
+
+msgctxt "model:product.brand.model,string:"
+msgid "Product Brand Model"
+msgstr "Modelo"
